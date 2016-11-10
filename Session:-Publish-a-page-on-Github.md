@@ -1,0 +1,39 @@
+# How to publish a website on Github
+http://pages.github.com/
+
+If necessary, create a Github account. Otherwise, sign in.
+If you sign up for the first time, Github asks if you want to start a project. You don't ;). (Projects are a new shiny feature of Github and they want to promote it.)
+
+## 1. Create a new repo
+Follow the steps on http://pages.github.com/.
+You want to create a user site.
+
+## 2. The question "What git client are you using?" was answered with: A terminal.
+### 2a. This requires git (a versioning control system)
+https://en.wikipedia.org/wiki/Git
+
+### 2b. Download and install git
+https://git-scm.com/download/
+(Note for Windows: During installation, the installer asks many questions. Simply use the default options.)
+
+## 3. The terminal (aka console)
+On Mac: Open the terminal. (In the Spotlight Search, type in: Terminal)
+On Windows: Open the console. (Via the Start taskbar, it might also be called Prompt or Command Prompt.)
+
+### 3a. Now what the h…?!?!!
+Here's a nice video for the first steps in the command line (that's another word for terminal or console). 
+https://www.youtube.com/watch?v=-Vl4rpZVA6I
+Note: Some commands on Windows are a bit different. 
+
+Basic commands:
+Show (list) the content of the current directory (folder)
+Mac: ls
+Win: dir
+
+Change the current directory (= when you click on a folder in your Finder/Explorer)
+Both: cd <name-of-folder>
+
+Create a new directory
+Both: mkdir <name-of-folder>
+
+// tbc…
