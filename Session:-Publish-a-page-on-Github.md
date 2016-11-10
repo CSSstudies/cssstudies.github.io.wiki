@@ -1,5 +1,5 @@
 # How to publish a website on Github
-http://pages.github.com/       
+Walk-through: http://pages.github.com/       
 
 If necessary, create a Github account. Otherwise, sign in.         
 If you sign up for the first time, Github asks if you want to start a project. You don't ;). (Projects are a new shiny feature of Github and they want to promote it.)        
@@ -34,16 +34,18 @@ _When you open the terminal/console, it always starts at the home directory._
 #### Change the current directory (= when you click on a folder in your Finder/Explorer)      
 _Imagine your folders and subfolders are visualized as a tree. If you open a folder, you go one level down. If you go back, you go one level up._      
 Both: `cd <name-of-folder>`      
-(= you go one or more level down)     
+(= you go one or more level down.)     
 Both `cd ..`     
-(= you go one level up)      
+(= you go one level up)           
+Example: `cd css-exercises`        
+(Note: The pointy arrows are not used, this is a convention to show "put your own name in here".)       
 
 #### Create a new directory     
 Both: `mkdir <name-of-folder>`     
 
 ## 4. Clone your repository
 Head back to https://pages.github.com/ and follow the steps 2-5.      
-**On step 2:** Before you clone, you might want to create a specific folder the exercises. In the terminal, `cd` your to that folder.           
+**On step 2:** Before you clone, you might want to create a specific folder the exercises. In the terminal, `cd` your way to that folder.           
 **On step 3:** You can also go to your Finder/Explorer and copy an existing file (or create new file or add whatever you want).      
 **On step 4:** If you get an error and the terminal/console says something about missing or untracked files, run `git init` once. "Run xyz" means: Type in the command and hit enter. The computer then actually runs the command ;). `git init` initializes and starts tracking all changes inside your directory.     
 
