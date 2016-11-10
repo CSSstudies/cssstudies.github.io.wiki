@@ -1,6 +1,6 @@
 ### Basic workflow
 `git pull`       
-…Work on your website…
+…Work on your website…        
 `git add --all`       
 `git commit -m "Short description of the changes"`        
 `git push origin master`           
