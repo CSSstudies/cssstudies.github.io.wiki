@@ -25,20 +25,20 @@ Here's a nice video for the first steps in the command line (that's another word
 https://www.youtube.com/watch?v=-Vl4rpZVA6I
 Note: Some commands on Windows are a bit different. 
 
-**Basic commands:**
-Show (list) the content of the current directory (folder)
-Mac: `ls`
-Win: `dir`
-_When you open the terminal/console, it always starts at the home directory._
+**Basic commands:**      
+Show (list) the content of the current directory (folder)      
+Mac: `ls`      
+Win: `dir`     
+_When you open the terminal/console, it always starts at the home directory._      
 
-Change the current directory (= when you click on a folder in your Finder/Explorer)
-_Imagine your folders and subfolders are visualized as a tree. If you open a folder, you go one level down. If you go back, you go one level up._
-Both: `cd <name-of-folder>`
-(= you go one or more level down)
-Both `cd ..`
-(= you go one level up)
+Change the current directory (= when you click on a folder in your Finder/Explorer)      
+_Imagine your folders and subfolders are visualized as a tree. If you open a folder, you go one level down. If you go back, you go one level up._      
+Both: `cd <name-of-folder>`      
+(= you go one or more level down)     
+Both `cd ..`     
+(= you go one level up)      
 
-Create a new directory
-Both: `mkdir <name-of-folder>`
+Create a new directory     
+Both: `mkdir <name-of-folder>`     
 
 // tbc…
